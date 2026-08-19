@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "google-photos": {
+      "command": "bash",
+      "args": ["scripts/serve-stdio.sh"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Google Photos MCP setup
+# The third-party server is cloned/built locally by scripts/setup.sh — not committed.
+/vendor/
+
+# Secrets and OAuth tokens — NEVER commit these
+.env
+*.tokens.json
+tokens.db
+tokens.json
+
+# Node
+node_modules/
+
+# Server log files
+combined.log
+error.log
+*.log
